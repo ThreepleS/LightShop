@@ -1,0 +1,24 @@
+# Python / Backend
+backend/.venv/
+backend/__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+__pycache__/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+
+# Environment / Secrets
+.env
+.env.*
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
